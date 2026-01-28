@@ -1,0 +1,2403 @@
+.screen {
+  overflow: hidden;
+  width: 100%;
+  min-width: 100%;
+  min-height: 8753px;
+  position: relative;
+}
+
+
+.screen .rectangle {
+  position: absolute;
+  top: 0;
+  left: 1px;
+  width: 100%;
+  height: 1813px;
+  background-color: #ffffff;
+}
+
+.screen .div {
+  position: absolute;
+  top: 1900px;
+  left: 1px;
+  width: 100%;
+  height: 6853px;
+  background-color: var(--recruitgraybg);
+}
+
+.screen .rectangle-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 909px;
+  background: linear-gradient(
+    180deg,
+    rgba(243, 243, 243, 1) 0%,
+    rgba(255, 255, 255, 1) 100%
+  );
+}
+
+.screen .rectangle-3 {
+  position: absolute;
+  top: 899px;
+  left: 1px;
+  width: 100%;
+  height: 1051px;
+  background-color: #252730;
+}
+
+.screen .p {
+  position: absolute;
+  top: 526px;
+  left: calc(50.00% - 640px);
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: 60px;
+}
+
+.screen .text-wrapper {
+  color: #000000;
+}
+
+.screen .span {
+  color: #3044e3;
+}
+
+.screen .header-logo {
+  position: absolute;
+  top: 25px;
+  left: 17px;
+  width: 171px;
+  height: 54px;
+  aspect-ratio: 3.19;
+  object-fit: cover;
+}
+
+.screen .overlap-group {
+    position: absolute;
+    width: 100%;
+    height: 744px;
+    top: 1022px;
+    left: 10%;
+}
+
+.screen .element {
+  position: absolute;
+  width: 702px;
+  height: 673px;
+  top: 0;
+  left: 510px;
+}
+
+.screen .img {
+  position: absolute;
+  width: 1338px;
+  height: 587px;
+  top: 157px;
+  left: 0;
+}
+
+.screen .text-wrapper-2 {
+  position: absolute;
+  top: 1189px;
+  left: 50px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 60px;
+  letter-spacing: 0;
+  line-height: 96.0px;
+}
+
+.screen .text-wrapper-3 {
+  top: 1097px;
+  left: 719px;
+  width: 502px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  line-height: 70px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .text-wrapper-4 {
+  top: 1097px;
+  left: 86px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #3044e3;
+  font-size: 60px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .element-2 {
+  position: absolute;
+  top: 0;
+  left: 17px;
+  width: 1423px;
+  height: 909px;
+}
+
+.screen .group {
+  position: absolute;
+  top: 0;
+  /* left: 1192px; */
+  right: 0;
+  width: 235px;
+  height: 72px;
+}
+
+.screen .rectangle-4 {
+  width: 233px;
+  height: 72px;
+  background-color: #3044e3;
+  border-radius: 0px 0px 0px 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.screen .group-2 {
+  position: absolute;
+  top: 28px;
+  left: 191px;
+  width: 18px;
+  height: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.screen .rectangle-5 {
+  margin-left: 2px;
+  width: 16px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 0px 0px 0px 10px;
+}
+
+.screen .rectangle-6 {
+  margin-left: 7px;
+  width: 11px;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 0px 0px 0px 10px;
+}
+
+.screen .rectangle-7 {
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 0px 0px 0px 10px;
+}
+
+.screen .text-wrapper-5 {
+  position: absolute;
+  top: 25px;
+  left: 41px;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  line-height: normal;
+  color: #ffffff;
+  letter-spacing: 0;
+}
+
+.screen .vector {
+  position: absolute;
+  top: 16px;
+  left: 166px;
+  width: 1px;
+  height: 41px;
+}
+
+.screen .group-3 {
+  position: absolute;
+  top: 29px;
+  left: 120px;
+  width: 13px;
+  height: 13px;
+}
+
+.screen .rectangle-8 {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  border-radius: 0px 0px 0px 10px;
+  border: 2px solid;
+  border-color: #ffffff;
+}
+
+.screen .rectangle-9 {
+  position: absolute;
+  top: 0;
+  left: 4px;
+  width: 9px;
+  height: 9px;
+  border-radius: 0px 0px 0px 10px;
+  border: 2px solid;
+  border-color: #ffffff;
+}
+
+.screen .text-wrapper-6 {
+  position: absolute;
+  top: 2687px;
+  left: 106px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blackfont);
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-7 {
+  position: absolute;
+  top: 3637px;
+  left: 106px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blackfont);
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .TRUST-CONNECT {
+  position: absolute;
+  top: 2493px;
+  left: 81px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--blackfont);
+  font-size: 75px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen .ABOUT-COMPANY {
+  position: absolute;
+  top: 3443px;
+  left: 81px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--blackfont);
+  font-size: 75px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen .group-4 {
+  position: absolute;
+  width: 100%;
+  height: 514px;
+  top: 2869px;
+  left: 0;
+}
+
+.screen .group-wrapper {
+  position: absolute;
+  width: 1340px;
+  height: 732px;
+  top: 5474px;
+  left: 51px;
+  display: flex;
+  justify-content: center;
+  background-image: url(../img/recruit_bg.svg);
+  background-size: 100% 100%;
+}
+
+.screen .group-5 {
+  margin-top: 66px;
+  width: 845px;
+  height: 555px;
+  margin-left: -393px;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen .CULTURE-RECRUIT {
+  margin-left: 23px;
+  width: 816px;
+  height: 91px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 75px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen .text-wrapper-8 {
+  margin-left: -406px;
+  height: 128px;
+  width: 439px;
+  align-self: center;
+  margin-top: 23px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: var(--1);
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: 64.0px;
+}
+
+.screen .text-wrapper-9 {
+  margin-left: 23px;
+  width: 502px;
+  height: 184px;
+  margin-top: 30px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 45.6px;
+}
+
+.screen .group-6 {
+  margin-left: 23px;
+  position: relative;
+  margin-top: 39px;
+  width: 282px;
+  height: 60px;
+}
+
+.screen .rectangle-10 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 60px;
+  border-radius: 30px;
+  border: 1px solid;
+  border-color: var(--1);
+}
+
+.screen .text-wrapper-10 {
+  position: absolute;
+  top: 17px;
+  left: 76px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--1);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .ellipse {
+  top: 27px;
+  left: 248px;
+  width: 7px;
+  height: 7px;
+  background-color: var(--1);
+  border-radius: 3.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .group-7 {
+  position: absolute;
+  top: 5696px;
+  left: 1px;
+  width: 100%;
+  height: 3057px;
+}
+
+.screen .group-8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3057px;
+}
+
+.screen .base {
+  position: absolute;
+  top: 2465px;
+  left: 0;
+  width: 100%;
+  height: 592px;
+  background-color: var(--black);
+}
+
+.screen .text-wrapper-11 {
+  position: absolute;
+  top: 3015px;
+  left: 1187px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #9a9a9a;
+  font-size: 11px;
+  letter-spacing: 0;
+  line-height: 11px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-12 {
+  position: absolute;
+  top: 3015px;
+  left: 65px;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 14px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.screen .line {
+  position: absolute;
+  top: 2588px;
+  left: 65px;
+  width: 1319px;
+  height: 1px;
+  background-color: var(--light-gray);
+}
+
+.screen .top {
+  position: absolute;
+  width: 1319px;
+  height: 2540px;
+  top: 0;
+  left: 65px;
+  display: flex;
+  gap: 1180.1px;
+}
+
+.screen .view {
+  margin-top: 2521.8px;
+  width: 29.98px;
+  display: flex;
+}
+
+.screen .text-wrapper-13 {
+  margin-top: 0;
+  width: 27.98px;
+  height: 17.82px;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: #9a9a9a;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 12px;
+}
+
+.screen .to-top {
+  width: 111.04px;
+  height: 2539.76px;
+  position: relative;
+}
+
+.screen .to-top-2 {
+  position: absolute;
+  width: 18px;
+  height: 19px;
+  top: 0;
+  left: 91px;
+  background-image: url(./img/mask-group.png);
+  background-size: 100% 100%;
+}
+
+.screen .text-wrapper-14 {
+  position: absolute;
+  top: 2527px;
+  left: 0;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 13px;
+  white-space: nowrap;
+}
+
+.screen .vector-2 {
+  position: absolute;
+  top: 2531px;
+  left: 98px;
+  width: 11px;
+  height: 6px;
+}
+
+.screen .text-wrapper-15 {
+  position: absolute;
+  top: 2844px;
+  left: 65px;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--1);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .sec-cta-wrapper {
+  position: absolute;
+  height: 369px;
+  top: 7693px;
+  left: 51px;
+  display: flex;
+  align-items: flex-start;
+  min-width: 1340px;
+}
+
+.screen .sec-cta {
+  width: 1340px;
+  display: flex;
+}
+
+.screen .recrit {
+  margin-top: 0;
+  width: 1348px;
+  height: 369px;
+  position: relative;
+}
+
+.screen .rectangle-11 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 660px;
+  height: 369px;
+  background-color: var(--blue);
+  border-radius: 18px;
+  backdrop-filter: blur(2px) brightness(100%);
+  -webkit-backdrop-filter: blur(2px) brightness(100%);
+}
+
+.screen .ellipse-2 {
+  top: 252px;
+  left: 543px;
+  width: 77px;
+  height: 77px;
+  background-color: var(--1);
+  border-radius: 38.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .vector-3 {
+  position: absolute;
+  top: 278px;
+  left: 576px;
+  width: 16px;
+  height: 24px;
+}
+
+.screen .rectangle-12 {
+  position: absolute;
+  top: 0;
+  left: 680px;
+  width: 660px;
+  height: 369px;
+  background-color: var(--black);
+  border-radius: 18px;
+  backdrop-filter: blur(2px) brightness(100%);
+  -webkit-backdrop-filter: blur(2px) brightness(100%);
+}
+
+.screen .text-wrapper-16 {
+  top: 60px;
+  left: 740px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--white);
+  font-size: 75px;
+  line-height: 75px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .text-wrapper-17 {
+  position: absolute;
+  top: 146px;
+  left: 761px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--1);
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-13 {
+  position: absolute;
+  top: 154px;
+  left: 740px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--1);
+  border-radius: 3px;
+}
+
+.screen .text-wrapper-18 {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  font-size: 75px;
+  line-height: 75px;
+  white-space: nowrap;
+  color: var(--1);
+  letter-spacing: 0;
+}
+
+.screen .text-wrapper-19 {
+  position: absolute;
+  top: 146px;
+  left: 86px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--1);
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-14 {
+  position: absolute;
+  top: 154px;
+  left: 65px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--1);
+  border-radius: 3px;
+}
+
+.screen .ellipse-3 {
+  top: 285px;
+  left: 1256px;
+  width: 11px;
+  height: 11px;
+  background-color: var(--1);
+  border-radius: 5.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .group-9 {
+  position: absolute;
+  top: 6322px;
+  left: 126px;
+  width: 1194px;
+  height: 1251px;
+}
+
+.screen .text-wrapper-20 {
+  left: 0;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--blackfont);
+  font-size: 75px;
+  line-height: normal;
+  position: absolute;
+  top: 0;
+  letter-spacing: 0;
+}
+
+.screen .text-wrapper-21 {
+  position: absolute;
+  top: 30px;
+  left: 405px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blackfont);
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-15 {
+  position: absolute;
+  top: 38px;
+  left: 384px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--blue);
+  border-radius: 3px;
+}
+
+.screen .div-wrapper {
+  position: absolute;
+  width: 280px;
+  height: 60px;
+  top: 27px;
+  left: 910px;
+  display: flex;
+}
+
+.screen .group-10 {
+  width: 282px;
+  height: 60px;
+  position: relative;
+}
+
+.screen .rectangle-16 {
+  width: 280px;
+  height: 60px;
+  border-radius: 30px;
+  border: 1px solid;
+  border-color: var(--black);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.screen .text-wrapper-22 {
+  position: absolute;
+  top: 17px;
+  left: 100px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--blackfont);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .ellipse-4 {
+  top: 27px;
+  left: 248px;
+  width: 7px;
+  height: 7px;
+  background-color: var(--black);
+  border-radius: 3.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .group-11 {
+  position: absolute;
+  top: 690px;
+  left: 0;
+  width: 1194px;
+  height: 91px;
+  display: flex;
+}
+
+.screen .text-wrapper-23 {
+  width: 247px;
+  height: 91px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--blackfont);
+  font-size: 75px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen .rectangle-17 {
+  margin-top: 38px;
+  margin-left: 28px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--blue);
+  border-radius: 3px;
+}
+
+.screen .text-wrapper-24 {
+  margin-top: 30px;
+  width: 120px;
+  height: 28px;
+  margin-left: 7px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blackfont);
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .group-12 {
+  margin-top: 26px;
+  width: 280px;
+  margin-left: 494px;
+  display: flex;
+}
+
+.screen .text-wrapper-25 {
+  position: absolute;
+  top: 17px;
+  left: 92px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--blackfont);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .group-13 {
+  position: absolute;
+  top: 131px;
+  left: 0;
+  width: 384px;
+  height: 459px;
+}
+
+.screen .rectangle-18 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 380px;
+  height: 459px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+
+.screen .rectangle-19 {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  width: 320px;
+  height: 214px;
+  background-color: #b1b1b1;
+  border-radius: 10px;
+}
+
+.screen .text-wrapper-26 {
+  top: 264px;
+  left: 26px;
+  width: 324px;
+  position: absolute;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #2a2e35;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 34.2px;
+}
+
+.screen .text-wrapper-27 {
+  position: absolute;
+  top: 414px;
+  left: 26px;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: #787878;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 22.8px;
+  white-space: nowrap;
+}
+
+.screen .frame {
+  position: absolute;
+  top: 410px;
+  left: 250px;
+  width: 112px;
+  height: 28px;
+  display: flex;
+  background-color: #2a2e35;
+  border-radius: 30px;
+}
+
+.screen .text-wrapper-28 {
+  margin-top: 2.5px;
+  width: 72px;
+  height: 23px;
+  margin-left: 20px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.8px;
+  white-space: nowrap;
+}
+
+.screen .group-14 {
+  position: absolute;
+  top: 131px;
+  left: 405px;
+  width: 384px;
+  height: 459px;
+}
+
+.screen .text-wrapper-29 {
+  margin-top: 2.5px;
+  width: 24px;
+  height: 23px;
+  margin-left: 44px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.8px;
+  white-space: nowrap;
+}
+
+.screen .group-15 {
+  position: absolute;
+  top: 131px;
+  left: 810px;
+  width: 384px;
+  height: 459px;
+}
+
+.screen .div-2 {
+  display: flex;
+  flex-direction: column;
+  width: 1180px;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 823px;
+  left: 10px;
+}
+
+.screen .group-16 {
+  position: relative;
+  width: 1182px;
+  height: 76px;
+  margin-right: -2.00px;
+}
+
+.screen .frame-wrapper {
+  position: absolute;
+  top: 45px;
+  left: 1068px;
+  width: 112px;
+  height: 28px;
+  display: flex;
+}
+
+.screen .frame-2 {
+  width: 112px;
+  background-color: #ffffff;
+  height: 28px;
+  display: flex;
+  border-radius: 30px;
+}
+
+.screen .text-wrapper-30 {
+  margin-top: 2.5px;
+  width: 48px;
+  height: 23px;
+  margin-left: 32px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blue);
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.8px;
+  white-space: nowrap;
+}
+
+.screen .group-17 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 134px;
+  height: 28px;
+  display: flex;
+  gap: 15px;
+}
+
+.screen .frame-3 {
+  width: 57px;
+  background-color: #2a2e35;
+  height: 28px;
+  display: flex;
+  border-radius: 30px;
+}
+
+.screen .text-wrapper-31 {
+  margin-top: 2.5px;
+  width: 28px;
+  height: 23px;
+  margin-left: 15px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 22.8px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-32 {
+  margin-top: 2px;
+  width: 60px;
+  height: 23px;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: #787878;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 22.8px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-33 {
+  top: 42px;
+  left: 0;
+  white-space: nowrap;
+  position: absolute;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #2a2e35;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 34.2px;
+}
+
+.screen .vector-4 {
+  position: relative;
+  width: 1180px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.screen .vector-5 {
+  position: relative;
+  width: 1180px;
+  height: 1px;
+  margin-bottom: -0.50px;
+  object-fit: cover;
+}
+
+.screen .group-18 {
+  position: absolute;
+  top: 2210px;
+  left: calc(50.00% - 999px);
+  width: 1752px;
+  height: 212px;
+}
+
+.screen .text-wrapper-34 {
+  left: calc(50.00% - 878px);
+  position: absolute;
+  top: -2px;
+  -webkit-text-stroke: 2px #9bc3e6;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: transparent;
+  font-size: 150px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 212px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-35 {
+  top: 0;
+  left: calc(50.00% + 147px);
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #c1d7eb;
+  font-size: 150px;
+  text-align: center;
+  line-height: 212px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .group-19 {
+  position: absolute;
+  top: 1706px;
+  left: calc(50.00% - 690px);
+  width: 1762px;
+  height: 212px;
+}
+
+.screen .text-wrapper-36 {
+  left: calc(50.00% - 883px);
+  position: absolute;
+  top: -2px;
+  -webkit-text-stroke: 2px #9bc3e6;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: transparent;
+  font-size: 150px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 212px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-37 {
+  top: 0;
+  left: calc(50.00% + 152px);
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #c1d7eb;
+  font-size: 150px;
+  text-align: center;
+  line-height: 212px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .group-20 {
+  position: absolute;
+  top: 1945px;
+  left: 308px;
+  width: 835px;
+  height: 823px;
+}
+
+.screen .rectangle-20 {
+  position: absolute;
+  top: 120px;
+  left: 120px;
+  width: 584px;
+  height: 584px;
+  border-radius: 292px;
+  border: 3px dashed;
+  border-color: var(--blue);
+  transform: rotate(49.71deg);
+}
+
+.screen .rectangle-21 {
+  position: absolute;
+  top: 167px;
+  left: 167px;
+  width: 490px;
+  height: 490px;
+  background-color: var(--recruitgraybg);
+  border-radius: 245px;
+}
+
+.screen .group-21 {
+  position: absolute;
+  top: 161px;
+  left: 57px;
+  width: 260px;
+  height: 260px;
+  background-color: var(--black);
+  border-radius: 160px;
+  border: 15px solid;
+  border-color: #f3f3f3;
+}
+
+.screen .group-22 {
+  position: absolute;
+  top: 161px;
+  left: 509px;
+  width: 260px;
+  height: 260px;
+  background-color: var(--black);
+  border-radius: 160px;
+  border: 15px solid;
+  border-color: #f3f3f3;
+}
+
+.screen .group-23 {
+  position: absolute;
+  top: 531px;
+  left: 282px;
+  width: 260px;
+  height: 260px;
+  background-color: var(--black);
+  border-radius: 160px;
+  border: 15px solid;
+  border-color: #f3f3f3;
+}
+
+.screen .group-24 {
+  position: absolute;
+  top: 184px;
+  left: 184px;
+  width: 461px;
+  height: 457px;
+}
+
+.screen .rectangle-22 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 457px;
+  height: 457px;
+  background-color: #ffffff1a;
+  border-radius: 228.5px;
+  backdrop-filter: blur(22px) brightness(100%);
+  -webkit-backdrop-filter: blur(22px) brightness(100%);
+  aspect-ratio: 1;
+}
+
+.screen .rectangle-23 {
+  position: absolute;
+  top: 67px;
+  left: 73px;
+  width: 315px;
+  height: 315px;
+  background-color: #ffffff;
+  border-radius: 180px;
+}
+
+.screen .text-wrapper-38 {
+  position: absolute;
+  top: 205px;
+  left: 114px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blackfont);
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 28.8px;
+}
+
+.screen .text-wrapper-39 {
+  position: absolute;
+  top: 165px;
+  left: 135px;
+  font-family: "Montserrat-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--blue);
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-40 {
+  position: absolute;
+  top: 282px;
+  left: 131px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 53.2px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-41 {
+  top: 256px;
+  left: 138px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #adcbf7;
+  font-size: 20px;
+  text-align: center;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .text-wrapper-42 {
+  position: absolute;
+  top: 282px;
+  left: 588px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 53.2px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-43 {
+  position: absolute;
+  top: 256px;
+  left: 577px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #adcbf7;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-44 {
+  position: absolute;
+  top: 654px;
+  left: 356px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 39.2px;
+}
+
+.screen .text-wrapper-45 {
+  position: absolute;
+  top: 624px;
+  left: 382px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #adcbf7;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.screen .rectangle-24 {
+  position: absolute;
+  top: 2695px;
+  left: 85px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--blue);
+  border-radius: 3px;
+}
+
+.screen .rectangle-25 {
+  position: absolute;
+  top: 3645px;
+  left: 85px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--blue);
+  border-radius: 3px;
+}
+
+.screen .group-25 {
+  position: absolute;
+  top: 1420px;
+  left: 81px;
+  width: 282px;
+  height: 60px;
+}
+
+.screen .rectangle-26 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 60px;
+  border-radius: 30px;
+  border: 1px solid;
+  border-color: #ffffff;
+}
+
+.screen .text-wrapper-46 {
+  position: absolute;
+  top: 17px;
+  left: 84px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .ellipse-5 {
+  top: 27px;
+  left: 248px;
+  width: 7px;
+  height: 7px;
+  background-color: #ffffff;
+  border-radius: 3.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .group-26 {
+  position: absolute;
+  top: 3736px;
+  left: 81px;
+  width: 282px;
+  height: 60px;
+}
+
+.screen .text-wrapper-47 {
+  position: absolute;
+  top: 17px;
+  left: 108px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--blackfont);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .group-27 {
+  position: absolute;
+  width: 854px;
+  height: 434px;
+  top: 3652px;
+  left: 577px;
+  display: flex;
+}
+
+.screen .group-28 {
+  width: 857.6px;
+  height: 434px;
+  margin-left: 0;
+  position: relative;
+}
+
+.screen .rectangle-27 {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 854px;
+  height: 433px;
+  background-color: #323544;
+}
+
+.screen .vector-6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 854px;
+  height: 434px;
+}
+
+.screen .SYSTEM-APP {
+  position: absolute;
+  top: 52px;
+  left: 51px;
+  width: 266px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--1);
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen .text-wrapper-48 {
+  position: absolute;
+  top: 180px;
+  left: 51px;
+  width: 247px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 45.6px;
+  white-space: nowrap;
+}
+
+.screen .group-29 {
+  position: absolute;
+  top: 248px;
+  left: 51px;
+  width: 366px;
+  height: 134px;
+}
+
+.screen .rectangle-28 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 216px;
+  height: 48px;
+  background-color: #ffffff;
+}
+
+.screen .rectangle-29 {
+  position: absolute;
+  top: 39px;
+  left: 1px;
+  width: 362px;
+  height: 92px;
+  background-color: #ffffff;
+}
+
+.screen .text-wrapper-49 {
+  position: absolute;
+  top: 1px;
+  left: 30px;
+  width: 160px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: var(--blackfont);
+  font-size: 25.8px;
+  letter-spacing: 0;
+  line-height: 49.1px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-50 {
+  position: absolute;
+  top: 34px;
+  left: 23px;
+  width: 315px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: var(--blue);
+  font-size: 50.9px;
+  letter-spacing: 0;
+  line-height: 96.8px;
+  white-space: nowrap;
+}
+
+.screen .group-30 {
+  position: absolute;
+  width: 830px;
+  height: 422px;
+  top: 4120px;
+  left: 589px;
+  display: flex;
+}
+
+.screen .group-31 {
+  position: relative;
+  width: 834px;
+  height: 422px;
+}
+
+.screen .rectangle-30 {
+  position: absolute;
+  top: 1px;
+  left: 0;
+  width: 830px;
+  height: 421px;
+  background-color: #323544;
+}
+
+.screen .vector-7 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 830px;
+  height: 422px;
+}
+
+.screen .text-wrapper-51 {
+  position: absolute;
+  top: 51px;
+  left: 50px;
+  font-family: "Montserrat-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: var(--1);
+  font-size: 50px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen .text-wrapper-52 {
+  position: absolute;
+  top: 175px;
+  left: 50px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 45.6px;
+  white-space: nowrap;
+}
+
+.screen .group-32 {
+  width: 356px;
+  position: absolute;
+  top: 241px;
+  left: 50px;
+  height: 131px;
+}
+
+.screen .rectangle-31 {
+  width: 185px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 47px;
+  background-color: var(--1);
+}
+
+.screen .rectangle-32 {
+  width: 352px;
+  position: absolute;
+  top: 38px;
+  left: 0;
+  height: 89px;
+  background-color: #ffffff;
+}
+
+.screen .text-wrapper-53 {
+  position: absolute;
+  top: 0;
+  left: 29px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: var(--blackfont);
+  font-size: 25.8px;
+  letter-spacing: 0;
+  line-height: 49.1px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-54 {
+  top: 34px;
+  left: 23px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: var(--blue);
+  font-size: 50.9px;
+  line-height: 96.8px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .group-33 {
+  position: absolute;
+  top: 4582px;
+  left: 589px;
+  width: 830px;
+  height: 422px;
+}
+
+.screen .group-34 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 834px;
+  height: 422px;
+}
+
+.screen .img-2 {
+  position: absolute;
+  top: 15px;
+  left: 435px;
+  width: 339px;
+  height: 365px;
+}
+
+.screen .group-35 {
+  width: 453px;
+  position: absolute;
+  top: 241px;
+  left: 50px;
+  height: 131px;
+}
+
+.screen .rectangle-33 {
+  width: 139px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 47px;
+  background-color: #ffffff;
+}
+
+.screen .rectangle-34 {
+  width: 449px;
+  position: absolute;
+  top: 38px;
+  left: 0;
+  height: 89px;
+  background-color: #ffffff;
+}
+
+.screen .img-3 {
+  position: absolute;
+  top: 3684px;
+  left: 1022px;
+  width: 339px;
+  height: 365px;
+}
+
+.screen .img-4 {
+  position: absolute;
+  top: 4148px;
+  left: 1022px;
+  width: 339px;
+  height: 365px;
+}
+
+.screen .text-wrapper-55 {
+  position: absolute;
+  top: 4036px;
+  left: 1291px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--1);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-56 {
+  position: absolute;
+  top: 4501px;
+  left: 1291px;
+  font-family: "Noto Sans JP-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--1);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .ellipse-6 {
+  top: 4036px;
+  left: 1378px;
+  width: 25px;
+  height: 25px;
+  background-color: var(--blue);
+  border-radius: 12.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .ellipse-7 {
+  top: 4510px;
+  left: 1387px;
+  width: 7px;
+  height: 7px;
+  background-color: var(--1);
+  border-radius: 3.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .vector-8 {
+  position: absolute;
+  top: 4044px;
+  left: 1388px;
+  width: 7px;
+  height: 9px;
+}
+
+.screen .group-36 {
+  position: absolute;
+  top: 5104px;
+  left: 609px;
+  width: 218px;
+  height: 216px;
+}
+
+.screen .ellipse-8 {
+  top: 0;
+  left: 0;
+  width: 216px;
+  height: 216px;
+  background-color: var(--black);
+  border-radius: 108px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .frame-4 {
+  position: absolute;
+  top: 32px;
+  left: 67px;
+  width: 117px;
+  height: 111px;
+}
+
+.screen .ellipse-9 {
+  top: 163px;
+  left: 152px;
+  width: 53px;
+  height: 53px;
+  background-color: var(--blue);
+  border-radius: 26.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .vector-9 {
+  position: absolute;
+  top: 181px;
+  left: 174px;
+  width: 12px;
+  height: 18px;
+}
+
+.screen .text-wrapper-57 {
+  position: absolute;
+  top: 154px;
+  left: 68px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--1);
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 38.0px;
+  white-space: nowrap;
+}
+
+.screen .group-37 {
+  position: absolute;
+  top: 5104px;
+  left: 895px;
+  width: 218px;
+  height: 216px;
+}
+
+.screen .frame-5 {
+  position: absolute;
+  top: 32px;
+  left: 65px;
+  width: 117px;
+  height: 111px;
+}
+
+.screen .ellipse-10 {
+  position: absolute;
+  top: 180px;
+  left: 167px;
+  width: 19px;
+  height: 19px;
+  background-color: var(--blue);
+  border-radius: 9.5px;
+  aspect-ratio: 1;
+}
+
+.screen .text-wrapper-58 {
+  position: absolute;
+  top: 154px;
+  left: 88px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--1);
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 38.0px;
+  white-space: nowrap;
+}
+
+.screen .group-38 {
+  position: absolute;
+  top: 5104px;
+  left: 1183px;
+  width: 218px;
+  height: 216px;
+}
+
+.screen .frame-6 {
+  position: absolute;
+  top: 34px;
+  left: 67px;
+  width: 117px;
+  height: 111px;
+}
+
+.screen .ellipse-11 {
+  top: 180px;
+  left: 166px;
+  width: 19px;
+  height: 19px;
+  background-color: var(--blue);
+  border-radius: 9.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.screen .group-39 {
+  position: absolute;
+  top: 5654px;
+  left: 627px;
+  width: 477px;
+  height: 478px;
+}
+
+.screen .group-40 {
+  position: absolute;
+  top: 5654px;
+  left: 1139px;
+  width: 215px;
+  height: 454px;
+}
+
+.screen .text-wrapper-59 {
+  position: absolute;
+  top: 5572px;
+  left: 992px;
+  font-family: "Noto Sans JP-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-35 {
+  position: absolute;
+  top: 5580px;
+  left: 971px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--1);
+  border-radius: 3px;
+}
+
+.screen .text-wrapper-60 {
+  position: absolute;
+  top: 5769px;
+  left: 939px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-61 {
+  position: absolute;
+  top: 5769px;
+  left: 1206px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-62 {
+  position: absolute;
+  top: 6014px;
+  left: 939px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-63 {
+  position: absolute;
+  top: 6014px;
+  left: 686px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .text-wrapper-64 {
+  position: absolute;
+  top: 6014px;
+  left: 1206px;
+  font-family: "Noto Sans JP-Black", Helvetica;
+  font-weight: 900;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.6px;
+  white-space: nowrap;
+}
+
+.screen .element-logo {
+  position: absolute;
+  top: 8396px;
+  left: 66px;
+  width: 361px;
+  height: 113px;
+  aspect-ratio: 3.19;
+  object-fit: cover;
+}
+
+.screen .frame-7 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 60px;
+  position: absolute;
+  top: 8401px;
+  left: 755px;
+}
+
+.screen .frame-8 {
+  display: flex;
+  flex-direction: column;
+  width: 179px;
+  align-items: flex-start;
+  gap: 35px;
+  position: relative;
+}
+
+.screen .group-41 {
+  position: relative;
+  width: 148px;
+  height: 16px;
+}
+
+.screen .text-wrapper-65 {
+  position: absolute;
+  width: 85.14%;
+  height: 100%;
+  top: 0;
+  left: 13.51%;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-36 {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  background-color: var(--blue);
+  border-radius: 2px;
+  aspect-ratio: 1;
+}
+
+.screen .frame-9 {
+  gap: 25px;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.screen .group-42 {
+  position: relative;
+  width: 94px;
+  height: 16px;
+}
+
+.screen .text-wrapper-66 {
+  position: absolute;
+  width: 76.60%;
+  height: 100%;
+  top: 0;
+  left: 21.28%;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.screen .frame-10 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.screen .group-43 {
+  position: relative;
+  width: 136.99px;
+  height: 12px;
+}
+
+.screen .text-wrapper-67 {
+  position: absolute;
+  width: 89.79%;
+  height: 100%;
+  top: 0;
+  left: 8.75%;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--1);
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 12px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-37 {
+  position: absolute;
+  width: 2.92%;
+  height: 12.38%;
+  top: 74.27%;
+  left: 0;
+  background-color: var(--1);
+}
+
+.screen .group-44 {
+  position: relative;
+  width: 172.99px;
+  height: 12px;
+}
+
+.screen .text-wrapper-68 {
+  position: absolute;
+  width: 91.91%;
+  height: 100%;
+  top: 0;
+  left: 6.93%;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--1);
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 12px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-38 {
+  width: 2.31%;
+  position: absolute;
+  height: 12.38%;
+  top: 74.27%;
+  left: 0;
+  background-color: var(--1);
+}
+
+.screen .group-45 {
+  position: relative;
+  width: 62.99px;
+  height: 12px;
+}
+
+.screen .text-wrapper-69 {
+  width: 77.79%;
+  height: 100%;
+  top: 0;
+  left: 19.04%;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 12px;
+  white-space: nowrap;
+  position: absolute;
+  color: var(--1);
+  letter-spacing: 0;
+}
+
+.screen .rectangle-39 {
+  width: 6.35%;
+  position: absolute;
+  height: 12.38%;
+  top: 74.27%;
+  left: 0;
+  background-color: var(--1);
+}
+
+.screen .group-46 {
+  position: relative;
+  width: 60.99px;
+  height: 12px;
+}
+
+.screen .text-wrapper-70 {
+  position: absolute;
+  width: 77.06%;
+  height: 100%;
+  top: 0;
+  left: 19.66%;
+  font-family: "Noto Sans JP-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--1);
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 12px;
+  white-space: nowrap;
+}
+
+.screen .rectangle-40 {
+  width: 6.55%;
+  position: absolute;
+  height: 12.38%;
+  top: 74.27%;
+  left: 0;
+  background-color: var(--1);
+}
+
+.screen .frame-11 {
+  width: 104px;
+  gap: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.screen .group-47 {
+  position: relative;
+  width: 98px;
+  height: 16px;
+}
+
+.screen .text-wrapper-71 {
+  position: absolute;
+  width: 77.55%;
+  height: 100%;
+  top: 0;
+  left: 20.41%;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.screen .group-48 {
+  position: relative;
+  width: 106px;
+  height: 16px;
+  margin-right: -2.00px;
+}
+
+.screen .text-wrapper-72 {
+  position: absolute;
+  width: 79.25%;
+  height: 100%;
+  top: 0;
+  left: 18.87%;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.screen .group-49 {
+  position: relative;
+  width: 74px;
+  height: 16px;
+}
+
+.screen .text-wrapper-73 {
+  position: absolute;
+  width: 70.27%;
+  height: 100%;
+  top: 0;
+  left: 27.03%;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.screen .group-50 {
+  position: relative;
+  width: 102px;
+  height: 16px;
+}
+
+.screen .text-wrapper-74 {
+  width: 78.43%;
+  height: 100%;
+  top: 0;
+  left: 19.61%;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  color: var(--1);
+  font-size: 16px;
+  line-height: 16px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.screen .group-51 {
+  position: relative;
+  width: 227px;
+  height: 230px;
+}
+
+.screen .group-52 {
+  position: relative;
+  height: 230px;
+  background-color: #323644;
+  border-radius: 10px;
+}
+
+.screen .RECRUIT-SITE-wrapper {
+  position: absolute;
+  width: 73.57%;
+  height: 40.87%;
+  top: 10.87%;
+  left: 11.01%;
+  display: flex;
+}
+
+.screen .RECRUIT-SITE {
+  flex: 1;
+  width: 165px;
+  font-family: "Montserrat-SemiBold", Helvetica;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 46.8px;
+  color: var(--1);
+  letter-spacing: 0;
+}
+
+.screen .ellipse-12 {
+  top: 188px;
+  left: 185px;
+  width: 11px;
+  height: 11px;
+  background-color: var(--1);
+  border-radius: 5.5px;
+  position: absolute;
+  aspect-ratio: 1;
+}

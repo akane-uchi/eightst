@@ -1,0 +1,34 @@
+<svg width="1340" height="732" viewBox="0 0 1340 732" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<mask id="mask0_169_548" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1340" height="732">
+<foreignObject x="0" y="0" width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2px);clip-path:url(#bgblur_0_169_548_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="4" width="1340" height="732" rx="18" fill="#3044E3"/>
+</mask>
+<g mask="url(#mask0_169_548)">
+<foreignObject x="-4" y="-4" width="1348" height="740"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2px);clip-path:url(#bgblur_1_169_548_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="4" width="1340" height="732" rx="18" fill="#3044E3"/>
+<path opacity="0.5" d="M122.789 -99.1951C144.087 -118.852 176.913 -118.852 198.211 -99.1951L203.453 -94.3573C216.202 -82.5911 233.712 -77.4496 250.798 -80.4555L257.824 -81.6914C286.368 -86.7131 313.983 -68.9663 321.273 -40.9148L323.067 -34.0111C327.431 -17.2202 339.382 -3.42821 355.381 3.28064L361.959 6.03904C388.687 17.247 402.324 47.1062 393.291 74.6459L391.067 81.4236C385.661 97.9083 388.258 115.972 398.09 130.265L402.132 136.142C418.558 160.022 413.887 192.513 391.399 210.797L385.864 215.297C372.403 226.242 364.822 242.842 365.366 260.182L365.589 267.312C366.498 296.281 345.001 321.089 316.198 324.312L309.109 325.106C291.868 327.035 276.516 336.902 267.598 351.783L263.932 357.902C249.034 382.763 217.538 392.011 191.564 379.151L185.172 375.986C169.625 368.288 151.375 368.288 135.828 375.986L129.436 379.151C103.462 392.011 71.9658 382.763 57.0681 357.902L53.4016 351.783C44.4841 336.902 29.1318 327.035 11.8907 325.106L4.80196 324.312C-24.0014 321.089 -45.4976 296.281 -44.5894 267.312L-44.3659 260.182C-43.8222 242.842 -51.4033 226.242 -64.8641 215.297L-70.3987 210.797C-92.8867 192.513 -97.5583 160.022 -81.1324 136.142L-77.0899 130.265C-67.2577 115.972 -64.6606 97.9083 -70.0675 81.4237L-72.2906 74.6459C-81.3235 47.1063 -67.6873 17.2471 -40.9589 6.03906L-34.3807 3.28065C-18.3817 -3.42821 -6.43094 -17.2202 -2.06727 -34.0111L-0.273106 -40.9148C7.01696 -68.9663 34.6316 -86.7131 63.1764 -81.6914L70.2016 -80.4555C87.2879 -77.4496 104.798 -82.5911 117.547 -94.3573L122.789 -99.1951Z" fill="url(#pattern0_169_548)"/>
+<g opacity="0.5">
+<path d="M464 460.441C464 397.237 515.164 346 578.279 346H769.721C832.836 346 884 397.237 884 460.441C884 523.645 832.836 574.882 769.721 574.882H578.279C515.164 574.882 464 523.645 464 460.441Z" fill="url(#pattern1_169_548)"/>
+<path d="M464 661.559C464 598.355 515.164 547.118 578.279 547.118H769.721C832.836 547.118 884 598.355 884 661.559C884 724.763 832.836 776 769.721 776H578.279C515.164 776 464 724.763 464 661.559Z" fill="url(#pattern2_169_548)"/>
+</g>
+<path opacity="0.5" d="M1006 202C1006 108.664 1081.66 33 1175 33L1344 33V371L1175 371C1081.66 371 1006 295.336 1006 202V202Z" fill="url(#pattern3_169_548)"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_169_548_clip_path" transform="translate(0 0)"><rect width="1340" height="732" rx="18"/>
+</clipPath><clipPath id="bgblur_1_169_548_clip_path" transform="translate(4 4)"><rect width="1340" height="732" rx="18"/>
+</clipPath><pattern id="pattern0_169_548" patternUnits="userSpaceOnUse" patternTransform="matrix(8 0 0 8 158.5 134.579)" preserveAspectRatio="none" viewBox="0 0 10 10" width="1" height="1">
+<g id="pattern0_169_548_inner">
+<circle cx="2.5" cy="2.5" r="2.5" fill="#D2D2D2"/>
+</g>
+</pattern><pattern id="pattern1_169_548" patternUnits="userSpaceOnUse" patternTransform="matrix(8 0 0 8 672 559)" preserveAspectRatio="none" viewBox="0 0 10 10" width="1" height="1">
+<g id="pattern1_169_548_inner">
+<circle cx="2.5" cy="2.5" r="2.5" fill="#D2D2D2"/>
+</g>
+</pattern><pattern id="pattern2_169_548" patternUnits="userSpaceOnUse" patternTransform="matrix(8 0 0 8 672 559)" preserveAspectRatio="none" viewBox="0 0 10 10" width="1" height="1">
+<g id="pattern2_169_548_inner">
+<circle cx="2.5" cy="2.5" r="2.5" fill="#D2D2D2"/>
+</g>
+</pattern><pattern id="pattern3_169_548" patternUnits="userSpaceOnUse" patternTransform="matrix(8 0 0 8 1173 200)" preserveAspectRatio="none" viewBox="0 0 10 10" width="1" height="1">
+<g id="pattern3_169_548_inner">
+<circle cx="2.5" cy="2.5" r="2.5" fill="#D2D2D2"/>
+</g>
+</pattern></defs>
+</svg>
